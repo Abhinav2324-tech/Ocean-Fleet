@@ -17,6 +17,7 @@ public class UserInterface {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner scanner = new Scanner(System.in);
         VesselUtil vesselUtil = new VesselUtil();
 
@@ -67,6 +68,7 @@ public class UserInterface {
 
         System.out.println("High performance vessels are");
 
+        // Visit each vessel in the high performance vessels.
         for (Vessel vessel : highPerformanceVessels) {
             displayVessel(vessel);
         }
@@ -77,6 +79,7 @@ public class UserInterface {
     // Display vessel details in the required format
     private static void displayVessel(Vessel vessel) {
 
+        // Look up the vessel ID used by this operation.
         System.out.println(
                 vessel.getVesselId() + " | " +
                         vessel.getVesselName() + " | " +

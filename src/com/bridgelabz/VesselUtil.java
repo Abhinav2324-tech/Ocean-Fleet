@@ -1,3 +1,7 @@
+/*
+ * Stores vessel performance records and provides the vessel queries
+ * available in this use case.
+ */
 
 package com.bridgelabz;
 
@@ -26,12 +30,14 @@ public class VesselUtil {
 
     // Add vessel performance details
     public void addVesselPerformance(Vessel vessel) {
+        // Store the vessel record so subsequent queries can find it.
         vesselList.add(vessel);
     }
 
     // Retrieve vessel by its ID
     public Vessel getVesselById(String vesselId) {
 
+        // Scan the available records for the requested vessel identifier.
         for (Vessel vessel : vesselList) {
             if (vessel.getVesselId().equals(vesselId)) {
                 return vessel;
@@ -44,6 +50,7 @@ public class VesselUtil {
     // Retrieve all vessels having the highest average speed
     public List<Vessel> getHighPerformanceVessels() {
 
+        // Collect the vessels that satisfy the performance criteria.
         List<Vessel> highPerformanceVessels = new ArrayList<>();
 
         // Return empty list when no records exist
