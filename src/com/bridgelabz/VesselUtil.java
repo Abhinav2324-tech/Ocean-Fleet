@@ -34,6 +34,7 @@ public class VesselUtil {
 
     // Method to add a vessel to the list
     public void addVesselPerformance(Vessel vessel) {
+        // Store the vessel record so subsequent queries can find it.
         vesselList.add(vessel);
     }
 }
