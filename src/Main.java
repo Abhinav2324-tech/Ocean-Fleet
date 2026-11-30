@@ -1,3 +1,7 @@
+/*
+ * Runs the current Ocean Fleet use case and displays its sample vessel data
+ * or query results.
+ */
 
 import com.bridgelabz.Vessel;
 import com.bridgelabz.VesselUtil;
@@ -34,6 +38,7 @@ public class Main {
         // Display the high-performance vessels
         System.out.println("High performance vessels are");
 
+        // Visit each vessel in the high performance vessels.
         for (Vessel vessel : highPerformanceVessels) {
             System.out.println(
                     vessel.getVesselId() + " | " +
