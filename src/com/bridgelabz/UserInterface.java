@@ -78,6 +78,7 @@ public class UserInterface {
         // Display high-performance vessels
         System.out.println("High performance vessels are");
 
+        // Visit each vessel in the high performance vessels.
         for (Vessel vessel : highPerformanceVessels) {
             System.out.println(
                     vessel.getVesselId() + " | " +
