@@ -1,3 +1,7 @@
+/*
+ * Stores vessel performance records and provides the vessel queries
+ * available in this use case.
+ */
 
 package com.bridgelabz;
 
@@ -26,6 +30,7 @@ public class VesselUtil {
 
     // UC2: Add vessel performance details
     public void addVesselPerformance(Vessel vessel) {
+        // Store the vessel record so subsequent queries can find it.
         vesselList.add(vessel);
     }
 
